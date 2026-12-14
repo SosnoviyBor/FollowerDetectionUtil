@@ -74,7 +74,7 @@ local function startAIPackage(pkg)
     end
 end
 
-local function removeAIPackage(pkgType)
+local function removeAIPackages(pkgType)
     if pkgType == "Follow" then
         noLongerFollowing()
     end
@@ -103,7 +103,7 @@ return {
     eventHandlers = {
         Died = noLongerFollowing,
         StartAIPackage = startAIPackage,
-        RemoveAIPackage = removeAIPackage,
+        RemoveAIPackages = removeAIPackages,
         FDU_SyncFollowerList = syncFollowerList,
         FDU_SyncState = syncState,
     },

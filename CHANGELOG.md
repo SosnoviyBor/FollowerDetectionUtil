@@ -1,5 +1,9 @@
 # Follower Detection Util (OpenMW)
 
+## 3.1.1
+
+- Fixed typo in code that prevented detecting `removeAIPackages` events
+
 ## 3.1
 
 - Added `I.FollowerDetectionUtil.registerSummonFilter(filter)` for custom summon record IDs for custom summons compatibility
